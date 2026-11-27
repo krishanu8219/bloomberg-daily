@@ -1,0 +1,52 @@
+name: Daily five
+
+on:
+  schedule:
+    - cron: "27 5 * * *"   # 05:27 UTC = 06:27 Rome (07:27 in summer); GitHub may start it a little late
+  workflow_dispatch:        # "Run workflow" button: re-pick today's five now
+  push:
+    branches: [main]        # deploy site changes; doesn't re-pick
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-five
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Pick today's five
+        if: github.event_name != 'push'
+        run: python3 scripts/update.py
+
+      - name: Render site
+        if: github.event_name == 'push'
+        run: python3 scripts/update.py --render-only
+
+      - name: Save picks to the repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily five for $(TZ=Europe/Rome date +%F)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v5

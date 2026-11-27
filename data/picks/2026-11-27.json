@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-27",
+  "generated": "2026-11-27T18:35:15+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Preparing for Doomsday: UK Scrambles to Be Ready for Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/can-andy-burnham-finally-build-uk-civil-defense-with-be-ready",
+      "summary": "When the lights go out, Chris Searle knows exactly what happens next.",
+      "author": "Maddie Parker",
+      "section": "Politics",
+      "published": "2026-11-27T06:00:24+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Britain’s Richest Families Cushion Cost-Squeeze With Extra Cash",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/britain-s-richest-families-cushion-cost-squeeze-with-extra-cash",
+      "summary": "Feeling the pinch from higher taxes and wage costs, UK businesses got little relief from Chancellor of the Exchequer John Healey’s budget last month. But some of Britain’s richest private company owners have found a reprieve of their own…",
+      "author": "Ben Stupples",
+      "section": "Finance",
+      "published": "2026-11-27T06:15:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Blue Populists Have One Target: Big Tech",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-11-27/blue-populist-democrats-have-one-target-breaking-up-big-tech",
+      "summary": "The blue wave that swept over the US on November 3rd was so big that it’s easy to be carried away with statistics. But even more important than the size of the sweep is the changing nature of the party that achieved it. This Democratic…",
+      "author": "Adrian Wooldridge",
+      "section": "Opinion",
+      "published": "2026-11-27T14:00:08+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+      "summary": "A pair of Chinese firms installed Nvidia Corp.’s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker.",
+      "author": "Andy Lin, Mackenzie Hawkins and Kari Lindberg",
+      "section": "Technology",
+      "published": "2026-11-27T12:45:46+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "How an Aluminum Squeeze Brought the LME to the Brink of Crisis Again",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/how-an-aluminum-squeeze-brought-the-lme-to-the-brink-of-crisis-again",
+      "summary": "As a historic supply squeeze started to take hold of the global aluminum market in early November, the London Metal Exchange began receiving increasingly desperate calls pleading for it to step in.",
+      "author": "Mark Burton and Jack Farchy",
+      "section": "Markets",
+      "published": "2026-11-27T16:01:52+01:00",
+      "minutes": 7
+    }
+  ]
+}
