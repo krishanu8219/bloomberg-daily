@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-28",
+  "generated": "2026-11-28T15:25:35+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
+      "summary": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
+      "author": "Galit Altstein",
+      "section": "Markets",
+      "published": "2026-11-28T10:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "The Administrator and the Showman: Two Faces of Spain’s Right",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/the-administrator-and-the-showman-two-faces-of-spain-s-right",
+      "summary": "For more than eight years the political image of Spain has been shaped in the image of Socialist Party leader Pedro Sánchez, who relished the role of antagonist to Donald Trump overseas yet at home was a divisive figure for cutting an…",
+      "author": "Daniel Basteiro",
+      "section": "Life",
+      "published": "2026-11-28T12:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Taiwan’s Ruling DPP Concedes Taipei Race, Gains Key Cities",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
+      "summary": "Taiwan’s ruling Democratic Progressive Party conceded defeat in the race to win the Taipei mayoralty from the opposition Kuomintang’s Chiang Wan-an, even as it made significant gains elsewhere on the island in tightly fought local…",
+      "author": "Rebecca Choong Wilkins, Yian Lee and Chien-Hua Wan",
+      "section": "Politics",
+      "published": "2026-11-28T01:20:10+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Hiking’s Boom Is Leaving Trail Safety Behind",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-11-28/hiking-rescues-show-trail-safety-needs-an-upgrade",
+      "summary": "“The mountains are calling, and I must go,” naturalist John Muir wrote in 1873. A century and a half later, more are heeding that call: The US and UK have both seen an increase in the number of hikers, while in Australia, rates of…",
+      "author": "Sarah Green Carmichael",
+      "section": "Opinion",
+      "published": "2026-11-28T14:00:17+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Copper Price Volatility Clouds Peru’s El Niño Relief Spending",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/copper-price-volatility-clouds-peru-s-el-nino-relief-spending",
+      "summary": "Peru is preparing a major fiscal push to cushion the economy from El Niño just as one of the tailwinds that helped create room for that spending — a copper windfall — shows signs of fading.",
+      "author": "Carla Samon Ros",
+      "section": "Economics",
+      "published": "2026-11-27T15:00:00+01:00",
+      "minutes": 4
+    }
+  ]
+}
