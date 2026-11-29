@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T15:27:40+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+      "summary": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.",
+      "author": "Vince Golle and Craig Stirling",
+      "section": "Economics",
+      "published": "2026-11-28T22:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
+      "summary": "Voters are heading to the polls across Spain on Sunday in the first of a series of elections that threatens to reshape the European Union.",
+      "author": "Rodrigo Orihuela",
+      "section": "Politics",
+      "published": "2026-11-29T08:00:00+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "It Was Easier to Be a Parent in London Than in the US",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-11-29/it-was-easier-to-be-a-parent-in-london-than-in-the-us",
+      "summary": "We spent the summer in London for my husband’s work. I expected it to be easier for him professionally. But it turned out to be easier for our family life, too. Our return to Dallas this fall has been a wake-up call: America has let…",
+      "author": "Abby McCloskey",
+      "section": "Opinion",
+      "published": "2026-11-29T14:00:05+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Iran War Helps Stir Gulf Demand for Bunkers and Safe Rooms",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/iran-war-helps-stir-gulf-demand-for-bunkers-and-safe-rooms",
+      "summary": "For years, building a bomb shelter beneath a luxury home or school in a Gulf financial hub would have seemed excessive. The cities have marketed themselves as havens of safety and stability in a turbulent region, attracting entrepreneurs…",
+      "author": "Laura Gardner Cuesta",
+      "section": "Finance",
+      "published": "2026-11-29T10:00:00+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/jpmorgan-barclays-left-failed-cop-eyeing-significant-opportunities",
+      "summary": "The year’s most consequential climate talks may just have imploded, but the senior bankers attending them say they identified plenty of openings to strike deals.",
+      "author": "Alastair Marsh",
+      "section": "Climate",
+      "published": "2026-11-29T15:00:00+01:00",
+      "minutes": 4
+    }
+  ]
+}
