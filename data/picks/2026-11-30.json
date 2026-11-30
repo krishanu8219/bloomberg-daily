@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30T18:16:13+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Foreign Students Fueled Britain’s Business Schools. Now They’re Pulling Back",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/mba-programs-in-uk-see-fewer-foreign-students-enroll-with-anti-migrant-policies",
+      "summary": "International enrollment is plunging after years of tighter immigration rules, squeezing business schools whose tuition revenue helps support universities across the UK.",
+      "author": "Robb Mandelbaum",
+      "section": "Business",
+      "published": "2026-11-30T06:30:05+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+      "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
+      "author": "Maggie Eastland and Ian King",
+      "section": "Technology",
+      "published": "2026-11-29T19:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Feijóo Beat Spain’s Great Survivor, Now He Must Handle Far-Right",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/feijoo-beat-spain-s-great-survivor-now-he-must-handle-far-right",
+      "summary": "When Alberto Núñez Feijóo got his first chance to enter Spain’s national politics he took a pass.",
+      "author": "Daniel Basteiro",
+      "section": "Politics",
+      "published": "2026-11-30T13:05:38+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "What 700,000 Russian Dead Means For Putin and His War",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-11-30/ukrainian-hack-analysis-finds-700-000-russian-soldiers-dead-so-far",
+      "summary": "I recently watched a video of Serbian film director Emir Kusturica speaking with Vladimir Putin. Listening to the Russian president hold forth on Moscow’s role as protector of the human soul was surreal — not only because meeting him…",
+      "author": "Marc Champion",
+      "section": "Opinion",
+      "published": "2026-11-30T06:00:12+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+      "summary": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.",
+      "author": "Barbara Nascimento, Martha Beck and Simone Iglesias",
+      "section": "Markets",
+      "published": "2026-11-29T21:00:00+01:00",
+      "minutes": 5
+    }
+  ]
+}
