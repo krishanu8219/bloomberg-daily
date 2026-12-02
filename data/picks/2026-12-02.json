@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T01:08:44+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+      "summary": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96.",
+      "author": "Noah Buhayar and Alex Rajbhandari",
+      "section": "Finance",
+      "published": "2026-12-02T00:05:54+01:00",
+      "minutes": 15
+    },
+    {
+      "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+      "summary": "New $299 gadget goes on sale via the Muse app, launches in stores Thursday.",
+      "author": "Mark Gurman",
+      "section": "Technology",
+      "published": "2026-12-01T18:31:06+01:00",
+      "minutes": 11
+    },
+    {
+      "title": "The Trump Family’s Crypto Empire Just Took a $650 Million Hit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+      "summary": "A brutal selloff has shaken the crypto business at the heart of the Trump family’s digital-asset empire. The collapse of its own cryptocurrency has exposed the fragility of a network of interconnected businesses and has left investors…",
+      "author": "Olga Kharif and Tom Maloney",
+      "section": "Markets",
+      "published": "2026-12-02T00:34:46+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "More Companies Are Turning to AI to Make Compensation Decisions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/ai-tools-are-being-used-to-set-employee-salaries-and-pay-raises",
+      "summary": "Starting salaries and end-of-year pay raises are no longer solely up to human resources, and many employees don’t seem to mind.",
+      "author": "Taylor Nicole Rogers and Jo Constantz",
+      "section": "Business",
+      "published": "2026-12-01T11:00:07+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Modi’s Indian Parliament Deal Comes With a Catch",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/modi-s-indian-parliament-deal-comes-with-a-catch",
+      "summary": "During the last 50 years of sweeping global change — the collapse of the Soviet Union, the rise of post-Mao China, and the slow erosion of American hegemony — India kept its national politics remarkably steady. That stability gave…",
+      "author": "Andy Mukherjee",
+      "section": "Opinion",
+      "published": "2026-12-02T00:58:03+01:00",
+      "minutes": 6
+    }
+  ]
+}
