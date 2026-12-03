@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T06:26:40+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Where to Look for the Next Battery Breakthrough",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/where-to-look-for-the-next-battery-breakthrough",
+      "summary": "Batteries are one of the most exciting, fast-scaling technologies the world has ever seen. So what’s next for this remarkable story?",
+      "author": "Akshat Rathi and Oscar Boyd",
+      "section": "Climate",
+      "published": "2026-12-03T06:00:22+01:00",
+      "minutes": 30
+    },
+    {
+      "title": "How To Build a Better Place to Grow Old",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/nyc-s-pioneering-ad-hoc-retirement-community-is-getting-old-too",
+      "summary": "As residents aged, Manhattan’s Penn South housing co-op became a “naturally occurring retirement community.” Now the model it pioneered marks its 40th anniversary.",
+      "author": "Sara Harrison",
+      "section": "Business",
+      "published": "2026-12-02T14:57:24+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "China’s Oil Industry Turns to Plastics, and Global Rivals Feel the Heat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-s-oil-industry-turns-to-plastics-and-global-rivals-feel-the-heat",
+      "summary": "The country is adding new petrochemical manufacturing capacity at a rapid clip, which could lead to a glut.",
+      "author": "Dan Murtaugh",
+      "section": "News",
+      "published": "2026-12-03T00:00:10+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Warren Buffett’s Biggest Fans Spend and Invest His Way",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-s-die-hard-fans-spend-and-invest-his-way",
+      "summary": "Buffett's followers say his rule book for money, and for life, is more relevant than ever.",
+      "author": "Sarah Foster and Josyana Joshua",
+      "section": "Finance",
+      "published": "2026-12-02T22:56:40+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+      "summary": "The company behind ‘Grand Theft Auto VI’ voted overwhelmingly against union recognition amid a range of contentious arguments",
+      "author": "Jason Schreier",
+      "section": "Politics",
+      "published": "2026-12-02T21:20:53+01:00",
+      "minutes": 7
+    }
+  ]
+}
