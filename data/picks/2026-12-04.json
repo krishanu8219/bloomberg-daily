@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-04T07:15:56+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "How Nvidia Omitted And Deflected on Megaspeed For a Year: Timeline",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang told Congress that he wants “to get to the bottom” of recent media reports regarding suspected chip smuggling by Megaspeed International Pte.",
+      "author": "Mackenzie Hawkins",
+      "section": "Technology",
+      "published": "2026-12-04T06:07:37+01:00",
+      "minutes": 12
+    },
+    {
+      "title": "Why Even Bitcoin Diehards Are Bailing on Crypto",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing",
+      "summary": "The latest crisis of confidence in Bitcoin is being driven by a fear more fundamental than the cryptocurrency’s usefulness or its notoriously wild price swings: whether the technology that keeps it secure will stand the test of time.",
+      "author": "Teresa Xie",
+      "section": "Markets",
+      "published": "2026-12-03T20:43:11+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Shaky Apartment Loans Fuel Biggest US Bank Blowup in Two Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/shaky-apartment-loans-fuel-biggest-us-bank-blowup-in-two-years",
+      "summary": "It took United Fidelity Bank 112 years to become a major lender to affordable apartments and just a few months for it to all unravel.",
+      "author": "Yizhu Wang and Patrick Clark",
+      "section": "Finance",
+      "published": "2026-12-03T15:08:44+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Bored Crew on Stranded Odyssey Play Waiting Game Off Singapore",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore",
+      "summary": "Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life onboard the Villa Vie Odyssey, once home to a well-traveled floating community of hundreds of cashed up…",
+      "author": "Tassia Sipahutar and Weilun Soon",
+      "section": "Politics",
+      "published": "2026-12-04T00:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "New York Is Overdue for Another Crackdown on Blocking the Box",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-03/new-york-city-traffic-enforcement-fails-to-address-blocking-the-box-gridlock",
+      "summary": "It’s that special time of year in New York City, when nearly every weekday with the exception of Monday is a “Gridlock Alert Day.” These days of anticipated major traffic congestion are designated by the city Department of Transportation…",
+      "author": "Justin Fox",
+      "section": "Opinion",
+      "published": "2026-12-03T13:30:15+01:00",
+      "minutes": 5
+    }
+  ]
+}
