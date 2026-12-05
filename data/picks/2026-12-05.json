@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T15:37:41+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "What Did You Do in Markets and Life, Mr. Buffett?",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-04/what-did-you-do-in-markets-and-life-mr-buffett",
+      "summary": "He was no less of a capitalist than the tech bros, but had an authenticity they can’t replicate.",
+      "author": "John Authers",
+      "section": "Opinion",
+      "published": "2026-12-04T15:00:14+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "The Best Way to Teach With AI? Make Students Argue With It",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-ai-is-being-used-in-mba-classes-to-stress-test-student-ideas",
+      "summary": "A Columbia Business School professor explains how using ChatGPT to challenge students’ ideas can strengthen critical thinking rather than replace it.",
+      "author": "Dan Wang",
+      "section": "Business",
+      "published": "2026-12-04T14:00:14+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "The 1970s Help Explain Today’s Wild Commodities Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/the-1970s-help-explain-today-s-wild-commodities-markets",
+      "summary": "The decade’s energy and food shocks offer powerful parallels — and lessons.",
+      "author": "Philip Delves Broughton",
+      "section": "News",
+      "published": "2026-12-04T14:00:17+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+      "summary": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
+      "author": "Jessica Menton",
+      "section": "Markets",
+      "published": "2026-12-04T14:40:11+01:00",
+      "minutes": 4
+    },
+    {
+      "title": "Trump Allies, ‘Inspector Gadget’ Creator Join SPAC Dealmakers Shrinking $2 Billion of IPO Plans",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-allies-join-spac-dealmakers-shrinking-2-billion-of-ipo-plans",
+      "summary": "SPAC dealmakers ranging from Trump family business partners to the creator of the Inspector Gadget cartoons are downsizing nearly $2 billion worth of listing plans after market turmoil soured sentiment toward riskier assets.",
+      "author": "Ben Scent and Anthony Hughes",
+      "section": "Politics",
+      "published": "2026-12-04T16:00:38+01:00",
+      "minutes": 4
+    }
+  ]
+}
