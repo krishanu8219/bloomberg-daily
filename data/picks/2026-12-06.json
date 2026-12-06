@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06T15:37:07+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Russia’s Mass Murderers Are Back in Fashion",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-06/dzerzhinsky-and-stalin-soviet-russian-mass-murderers-are-back-in-fashion",
+      "summary": "Around the same time that Donald Trump was proclaiming Russia’s President Vladimir Putin to be his “friend,” a ceremony was being held in Moscow to celebrate oppression. It marked the rehabilitation of one of the bloodiest of all…",
+      "author": "Max Hastings",
+      "section": "Opinion",
+      "published": "2026-12-06T09:00:37+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/abu-dhabi-wants-to-become-a-magnet-for-the-world-s-capital",
+      "summary": "For decades, Abu Dhabi has been one of the biggest exporters of capital, deploying its oil wealth across global markets. Now, it also wants to become a destination for the world’s money.",
+      "author": "Rachna Uppal, Swetha Gopinath and Alex Dooler",
+      "section": "Finance",
+      "published": "2026-12-06T12:30:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Clean-Tech Bets Backfire as Investors Navigate AI ‘Recalibration’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration",
+      "summary": "This was supposed to be the year in which clean-tech investors got rewarded for their loyalty. Instead, key green indexes are set to end 2026 having dramatically underperformed.",
+      "author": "Alastair Marsh, Coco Liu and William Mathis",
+      "section": "Climate",
+      "published": "2026-12-06T13:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Ukraine Is Trying to Counter Russia’s Influence in Africa",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-is-trying-to-counter-russia-s-influence-in-africa",
+      "summary": "Kyiv is aiming to reassert itself in a continent where it once had deeper ties as part of the Soviet Union and where Moscow has wielded its soft power.",
+      "author": "Antony Sguazzin and Volodymyr Verbianyi",
+      "section": "Politics",
+      "published": "2026-12-06T10:00:40+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Slovenians Vote on Controversial Plan to Ease Tax Burden on Richest",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-vote-on-controversial-plan-to-ease-tax-burden-on-richest-citizens",
+      "summary": "Slovenia goes to the polls on Sunday to decide whether more affluent citizens should pay less in tax and social contributions.",
+      "author": "Jan Bratanic",
+      "section": "Business",
+      "published": "2026-12-06T07:00:00+01:00",
+      "minutes": 3
+    }
+  ]
+}
