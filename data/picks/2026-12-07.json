@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-07T18:24:19+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Wall Street Firms Win Big in UK Government’s Social Housing Push",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/wall-street-firms-win-big-in-uk-government-s-social-housing-push",
+      "summary": "Blackstone and other large US companies are set to receive hundreds of millions of pounds in subsidies to develop low-cost homes.",
+      "author": "Natasha Voase",
+      "section": "Finance",
+      "published": "2026-12-07T06:00:29+01:00",
+      "minutes": 12
+    },
+    {
+      "title": "We Have Met the Enemy, and It’s Our Risk Perception",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-07/human-risk-perception-fails-in-the-age-of-ai-nuclear-war-and-climate-change",
+      "summary": "Both science and daily experience have long shown that we, Homo sapiens, are terrible at estimating risk, especially the relative risks of different decisions. That’s bad enough. What’s worse is that we may be getting even more terrible at…",
+      "author": "Andreas Kluth",
+      "section": "Opinion",
+      "published": "2026-12-07T11:00:26+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/warsh-keeps-fed-watchers-guessing-as-his-colleagues-fill-void",
+      "summary": "Six months into Kevin Warsh’s term as chairman of the Federal Reserve, close observers of the world’s most powerful central bank are clamoring for one thing: more Warsh.",
+      "author": "Enda Curran",
+      "section": "Economics",
+      "published": "2026-12-07T12:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Eisenkot Readies for Vote on Fragile Coalition to Oust Netanyahu",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu",
+      "summary": "Israeli opposition leader Gadi Eisenkot said he’s secured enough coalition partners to form a new government and replace Prime Minister Benjamin Netanyahu.",
+      "author": "Dan Williams",
+      "section": "Politics",
+      "published": "2026-12-07T09:07:44+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only deepened.",
+      "author": "Brody Ford and Ian King",
+      "section": "Technology",
+      "published": "2026-12-07T00:52:29+01:00",
+      "minutes": 6
+    }
+  ]
+}
