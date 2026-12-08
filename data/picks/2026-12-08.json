@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T17:59:39+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "The Rise and Fall of Luxury Weed’s Breakthrough Brand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/why-luxury-weed-brand-dosist-failed-despite-its-early-success",
+      "summary": "Dosist was a well-funded cannabis darling. What happened?",
+      "author": "Justine Harman",
+      "section": "Business",
+      "published": "2026-12-08T13:00:16+01:00",
+      "minutes": 11
+    },
+    {
+      "title": "Think You Hate Chardonnay? Drink Again",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chardonnay-the-wine-everyone-loves-to-hate-is-cool-again",
+      "summary": "Like caviar bumps and martinis, the once-maligned beverage is making a comeback.",
+      "author": "Ari Bendersky",
+      "section": "Life",
+      "published": "2026-12-08T11:15:14+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Real Estate CLO Pioneer Sinks Into Crisis After 90% Stock Crash",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/real-estate-clo-pioneer-sinks-into-crisis-after-90-stock-crash",
+      "summary": "It was, for a brief moment, the poster child for Wall Street’s rush to finance — and profit from — the vast wave of Americans moving to the Sun Belt.",
+      "author": "Scott Carpenter and Patrick Clark",
+      "section": "Finance",
+      "published": "2026-12-08T13:30:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/iran-fills-us-void-at-doha-forum-with-a-show-of-gulf-diplomacy",
+      "summary": "At the Persian Gulf’s preeminent annual gathering of diplomats, intelligence operatives and other officials, the extent of Washington’s diminished status among allies in the region was laid bare.",
+      "author": "Golnar Motevalli and Fiona MacDonald",
+      "section": "Politics",
+      "published": "2026-12-08T17:30:24+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Britain Wants to Save the World From an AI Wipeout",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/britain-wants-to-save-the-world-from-an-ai-wipeout",
+      "summary": "When a few of America’s top tech firms called last week for stronger encryption to protect us all from their artificial intelligence models, the immediate question was: Who exactly do they expect to act? Leaving aside the audacity of tech…",
+      "author": "Rosa Prince",
+      "section": "Opinion",
+      "published": "2026-12-08T06:00:07+01:00",
+      "minutes": 6
+    }
+  ]
+}
