@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T20:15:02+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "AI Agents Are Going Mainstream: Here's How to Pick the Right One for You",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chatgpt-muse-gemini-compete-as-personal-assistants-best-ai-agents-for-you",
+      "summary": "From managing inboxes to tracking subscriptions, AI agents promise to handle your online chores. Our reporter spent a month putting them to the test.",
+      "author": "Natalie Lung",
+      "section": "Technology",
+      "published": "2026-12-09T11:30:03+01:00",
+      "minutes": 14
+    },
+    {
+      "title": "Where Bikeshare Is Headed Next",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/as-nyc-caps-citi-bike-prices-lyft-looks-at-the-future-of-bikeshare",
+      "summary": "Lyft operates many of the world’s biggest bikeshare systems, including New York’s Citi Bike program. The head of its micromobility arm sees changes in the industry’s future.",
+      "author": "Sarah Holder",
+      "section": "Business",
+      "published": "2026-12-09T16:46:50+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "Private Bankers Helped Build Manchester City’s ‘Sham’ Funding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/private-bankers-helped-build-manchester-city-s-sham-funding",
+      "summary": "An executive from the football club was transferred to run a company allegedly used to funnel money from Abu Dhabi in contravention of financial fair play rules",
+      "author": "Harry Wilson and David Hellier",
+      "section": "Finance",
+      "published": "2026-12-09T07:30:22+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "The US and Russia Are Ruining the UN’s Search for a Leader",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-09/us-and-russia-undermine-the-un-s-secretary-general-search",
+      "summary": "The United Nations is once again living down to expectations, and the blame, if properly assigned, yet again belongs largely to two of its five veto-wielding members: Russia and the United States.",
+      "author": "Andreas Kluth",
+      "section": "Opinion",
+      "published": "2026-12-09T13:00:05+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "How California’s Hollywood Burbank Airport Terminal Opened in Record Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/how-california-s-hollywood-burbank-airport-terminal-was-built-in-record-time",
+      "summary": "Architects, engineers and contractors completed the new $1.3 billion facility in under 4 years — from design sketch to ribbon cutting.",
+      "author": "Kriston Capps",
+      "section": "News",
+      "published": "2026-12-09T15:30:07+01:00",
+      "minutes": 6
+    }
+  ]
+}
