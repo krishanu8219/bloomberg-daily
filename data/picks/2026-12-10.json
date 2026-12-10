@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T22:11:07+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Why the Investment Case for AI Is on Shaky Ground",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
+      "summary": "While the capabilities of artificial intelligence are clearly advancing, it's far from clear that the vast sums of money being poured into the technology will pay off",
+      "author": "Seth Fiegerman",
+      "section": "Politics",
+      "published": "2026-12-10T06:30:29+01:00",
+      "minutes": 11
+    },
+    {
+      "title": "The Growing Business of Giving Pets a Good Death",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-pet-death-doulas-hospice-vets-help-dogs-and-cats-in-final-days",
+      "summary": "More owners are turning to hospice vets and pet death doulas to help their animals spend their final days in the comfort of home.",
+      "author": "Gabriel Baumgaertner",
+      "section": "Life",
+      "published": "2026-12-10T11:15:18+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Taylor Swift’s 24-Hour Holiday Merch Drops Need a Rethink",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-10/taylor-swift-s-24-hour-holiday-merch-drops-need-a-rethink",
+      "summary": "Cyber Monday might have been the official start to the online holiday shopping season, but Taylor Swift fans had already been inundated with product launches in mid-November. Though many items are now sold out, Swifties have had mixed…",
+      "author": "Jessica Karl",
+      "section": "Opinion",
+      "published": "2026-12-10T14:00:15+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Dan Loeb's ‘Audi 5000’ Quip Shows NYC Rich Bristling at War on Wealth",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/mamdani-hochul-s-war-on-nyc-wealth-brings-audi-5000-diss-from-dan-loeb",
+      "summary": "After a series of bruising political developments this week, some of New York’s wealthiest residents are reviving threats to leave.",
+      "author": "Amanda L. Gordon and Nacha Cattan",
+      "section": "Finance",
+      "published": "2026-12-10T16:24:36+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+      "summary": "Amazon.com Inc. is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.",
+      "author": "Mark Gurman",
+      "section": "Technology",
+      "published": "2026-12-10T12:00:00+01:00",
+      "minutes": 6
+    }
+  ]
+}
