@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T23:15:04+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "What It’s Like to Be a Renter in America’s Hottest Housing Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/san-francisco-s-ai-fueled-boom-has-renters-facing-surge-pricing-buyouts",
+      "summary": "As AI wealth floods San Francisco, tenants face staggering rent increases, bidding wars and landlords willing to pay them to leave.",
+      "author": "Sarah Holder",
+      "section": "Politics",
+      "published": "2026-12-11T09:45:00+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "Rules That Made Companies Richer Are Now Making Them Vulnerable",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-to-be-resilient-and-prepare-for-ai-war-and-high-energy-prices",
+      "summary": "For decades, the global economy prized efficiency above all else. Now the pursuit of resilience is reshaping priorities for businesses, investors and governments.",
+      "author": "Simon Nixon",
+      "section": "Business",
+      "published": "2026-12-11T08:00:00+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Pinochet’s Ghost Haunts Global Pensions",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-11/pinochet-s-ghost-haunts-global-pensions",
+      "summary": "The Chicago Boys’ free-market laboratory after the 1973 Chilean coup is looking infirm in old age.",
+      "author": "John Authers",
+      "section": "Opinion",
+      "published": "2026-12-11T15:00:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Wall Street Quant Tactics Get New Life in a Booming 24/7 Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-quant-tactics-get-new-life-in-a-booming-24-7-market",
+      "summary": "Crypto traders are finding new ways to speculate even as the broader digital-asset market languishes: betting on South Korean memory-chip stocks while Seoul sleeps, trading crude oil through the weekend and taking leveraged positions in…",
+      "author": "Justina Lee, Muyao Shen and Carolyn Silverman",
+      "section": "Markets",
+      "published": "2026-12-11T13:15:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Britain Seeks to Broker New Year AI Accord Between US and China",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
+      "summary": "The UK is engaging American and Chinese officials in an attempt to broker an agreement on artificial intelligence safety soon in the new year that would involve deep independent access to their technology companies akin to nuclear…",
+      "author": "Alex Wickham",
+      "section": "Technology",
+      "published": "2026-12-11T09:00:00+01:00",
+      "minutes": 5
+    }
+  ]
+}
