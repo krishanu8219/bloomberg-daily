@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T21:57:13+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Software Loans Provide Edge for Bold Debt Traders",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+      "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+      "author": "Reshmi Basu",
+      "section": "Markets",
+      "published": "2026-12-12T21:00:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Big Business Softens Stance as Paid Leave Gains Momentum in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/big-business-softens-stance-as-paid-leave-gains-momentum-in-2027",
+      "summary": "Corporate America’s longstanding resistance to paid family and medical leave is showing signs of easing, potentially clearing a major hurdle to expanding benefits for millions of US workers.",
+      "author": "Simone Foxman",
+      "section": "Work",
+      "published": "2026-12-12T14:30:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Burnham’s Plan for Next Decade Overshadowed by Crises of Today",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/burnham-s-plan-for-next-decade-overshadowed-by-crises-of-today",
+      "summary": "Prime Minister Andy Burnham is putting the finishing touches on his plan to reshape Britain over the next decade. But members of the governing Labour Party are increasingly worried about how he’s get through the coming year.",
+      "author": "Alex Wickham",
+      "section": "Politics",
+      "published": "2026-12-12T07:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+      "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy.",
+      "author": "Georgie McKay",
+      "section": "Finance",
+      "published": "2026-12-12T15:30:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Movie Studio A24 Is Thinking Big. Its Fans Seem to Prefer Small",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-12/a24-s-hollywood-expansion-will-test-its-appetite-for-creative-risks",
+      "summary": "For A24, receiving 18 Golden Globe nominations across film categories — more than any other studio — wasn’t the only cause for celebration recently. The company also signed Backrooms director Kane Parsons to a three-year, first-look film…",
+      "author": "Miles Surrey",
+      "section": "Opinion",
+      "published": "2026-12-12T14:00:11+01:00",
+      "minutes": 5
+    }
+  ]
+}
