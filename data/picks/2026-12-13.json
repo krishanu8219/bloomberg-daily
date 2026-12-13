@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-13T21:11:17+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+      "summary": "Interest rate hikes expected in London, Frankfurt and Tokyo in the coming week may reaffirm the concerted push by rich economies to bring inflation back under control.",
+      "author": "Craig Stirling",
+      "section": "Economics",
+      "published": "2026-12-12T22:00:00+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Houthi Attacks Threaten MBS’s Grand Ambitions for Saudi Arabia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/saudi-arabia-s-mbs-faces-houthi-war-threat-to-economy-ipos-sports-ambitions",
+      "summary": "Saudi Arabia’s ambitions of becoming a global business and investment powerhouse are facing their biggest challenge in a decade. Near-daily attacks by the Houthis have threatened investor confidence, disrupted commerce and are increasingly…",
+      "author": "Bloomberg News",
+      "section": "Politics",
+      "published": "2026-12-13T12:30:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+      "summary": "The tension between fear of missing out on the latest AI developments and concern about profitability is set to persist into 2027, keeping broader equity markets relatively calm even as individual stocks swing wildly.",
+      "author": "Christian Dass, Bernard Goyder and David Marino",
+      "section": "Markets",
+      "published": "2026-12-13T16:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "JD Vance Is Still Caught in the Trump Trap",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-13/jd-vance-is-still-caught-in-the-trump-trap",
+      "summary": "Vice President JD Vance, in a flurry of speeches and interviews, is offering himself as an agent of change for Republicans seeking new direction after their midterm meltdown. But he is inadvertently demonstrating how difficult it will be…",
+      "author": "Ronald Brownstein",
+      "section": "Opinion",
+      "published": "2026-12-13T14:00:18+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what can go wrong.",
+      "author": "Bloomberg News",
+      "section": "Technology",
+      "published": "2026-12-13T06:00:01+01:00",
+      "minutes": 6
+    }
+  ]
+}
