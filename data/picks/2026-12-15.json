@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T00:06:52+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "A Tesla Critic Makes a Plea for Safer Self-Driving",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/-elon-take-the-wheel-a-tesla-critic-pleas-for-safer-self-driving",
+      "summary": "In “Elon Take the Wheel,” automotive journalist Edward Niedermeyer targets the electric automaker’s approach to marketing its autonomous vehicle technology.",
+      "author": "David Zipper",
+      "section": "News",
+      "published": "2026-12-14T14:14:01+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "Jane Street Quickly Emerges as a Force in US Retail Options Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/jane-street-emerges-as-citadel-securities-rival-in-us-retail-options-boom",
+      "summary": "Jane Street has done it again. In less than two years, it’s emerged as a major force in a new market, just as the day-traders are piling in.",
+      "author": "Denitsa Tsekova and Max Abelson",
+      "section": "Finance",
+      "published": "2026-12-14T13:00:10+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Crete Gets Its Moment in the Mediterranean Sun",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/crete-greece-s-next-it-island-takes-travelers-beyond-brilliant-beaches",
+      "summary": "A new generation of hoteliers is bringing their Greek island’s age-old hospitality back to life",
+      "author": "Brandon Presser",
+      "section": "Life",
+      "published": "2026-12-14T07:35:17+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Why Quantum Computing’s Promise Is So Hard to Fulfill",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/why-it-s-hard-to-make-quantum-computers-powerful-enough-to-crack-encryption",
+      "summary": "Quantum computers promise to solve problems beyond the reach of the most powerful conventional machines. Advocates say the technology will accelerate the development of new medicines and offer fresh insights into some of the world’s…",
+      "author": "Jake Rudnitsky",
+      "section": "Technology",
+      "published": "2026-12-14T14:15:11+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Can Trump’s Bid to Fire the Fed’s Lisa Cook Succeed?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+      "summary": "For more than a year, Donald Trump has sought to fire Federal Reserve Governor Lisa Cook, one of multiple efforts by the US president to gain more leverage over the central bank. This fall, the White House announced the formation of a…",
+      "author": "Erik Larson",
+      "section": "Politics",
+      "published": "2026-12-14T12:00:00+01:00",
+      "minutes": 6
+    }
+  ]
+}
