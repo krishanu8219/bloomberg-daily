@@ -1,55 +1,55 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T02:26:32+01:00",
+  "generated": "2026-12-16T17:12:32+01:00",
   "source": [
     "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
     "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
   ],
   "articles": [
     {
-      "title": "Russia Intensifies Its ‘Hybrid War’ on Europe With Cyberattacks and Drones",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/how-russia-is-intensifying-its-hybrid-war-against-europe-and-testing-nato",
-      "summary": "Despite a sharp increase in attacks, European leaders have been reluctant to define red lines that would trigger a NATO response.",
-      "author": "Wes Kosova",
-      "section": "Business",
-      "published": "2026-12-15T10:00:08+01:00",
-      "minutes": 7
-    },
-    {
-      "title": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/how-china-is-trying-to-isolate-taiwan-without-going-to-war",
-      "summary": "China’s Communist Party views the self-governing island of Taiwan as part of its territory.",
-      "author": "Yian Lee",
-      "section": "Politics",
-      "published": "2026-12-16T00:00:00+01:00",
-      "minutes": 7
-    },
-    {
-      "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
-      "summary": "Bankers who reaped the most from Southeast Asia’s data center boom are beginning to fret about a slowdown in deals and smaller bonuses, after US chip curbs upended one of their most lucrative pipelines.",
-      "author": "Sheryl Tian Tong Lee, Kari Lindberg and Aileen Chuang",
+      "title": "The Terrifying and Turbulent Road Ahead for Nvidia and Jensen Huang",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-and-president-trump-could-have-a-rough-2027",
+      "summary": "Nvidia’s CEO and his allies in Washington are learning that anger over his behavior — and his rehiring — won’t just blow over.",
+      "author": "Joshua Brustein",
       "section": "Technology",
-      "published": "2026-12-16T00:00:00+01:00",
+      "published": "2026-12-16T11:00:10+01:00",
+      "minutes": 11
+    },
+    {
+      "title": "Why a Breakthrough Cancer Treatment Faces a New Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/what-is-car-t-therapy-and-why-is-it-being-tested-beyond-cancer",
+      "summary": "When a treatment that transformed care for some blood cancers showed promise against autoimmune diseases including multiple sclerosis and lupus, pharmaceutical companies began pouring billions of dollars into testing the new approach. But…",
+      "author": "Jason Gale",
+      "section": "Business",
+      "published": "2026-12-16T15:30:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "It’s Time to Pour ‘Craft Beer’ Down the Drain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/what-is-craft-beer-the-label-has-lost-meaning-says-expert",
+      "summary": "There’s lots of great beer out there, but the label has lost all meaning in today’s oversaturated marketplace",
+      "author": "Tony Rehagen",
+      "section": "Life",
+      "published": "2026-12-16T12:25:08+01:00",
       "minutes": 7
     },
     {
-      "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
-      "summary": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
-      "author": "Ye Xie and Ruth Carson",
+      "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+      "summary": "Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&A tied to the rapid and still largely unchecked rise of artificial intelligence.",
+      "author": "Ryan Gould, Michelle F. Davis, David Carnevali and Vinicy Chan",
       "section": "Markets",
-      "published": "2026-12-16T00:30:11+01:00",
-      "minutes": 5
+      "published": "2026-12-16T06:00:00+01:00",
+      "minutes": 6
     },
     {
-      "title": "That Nightly Glass of Malbec Just Got Harder to Justify",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-15/heart-health-guidelines-that-red-wine-isn-t-healthy-are-welcome-clarity",
-      "summary": "It’s official: Alcohol is no longer considered healthy for your heart. And smoking weed is not the benign habit Americans make it out to be — in fact, it’s bad for your heart.",
-      "author": "Lisa Jarvis",
+      "title": "The James Bond Plot Twist That Has US Allies Shaken — and Stirred",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-16/us-allies-are-building-spy-agencies-to-counter-american-unreliability",
+      "summary": "Something remarkable — good in some ways, regrettable in others — is happening in the spy agencies of the world’s democratic middle powers: New ones are sprouting, existing ones are expanding or gaining new legal rights to snoop and…",
+      "author": "Andreas Kluth",
       "section": "Opinion",
-      "published": "2026-12-15T13:00:08+01:00",
-      "minutes": 5
+      "published": "2026-12-16T11:00:08+01:00",
+      "minutes": 6
     }
   ]
 }
