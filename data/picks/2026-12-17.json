@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T12:50:30+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "China’s Envision Has a Plan for Green Data Centers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/china-s-envision-has-a-plan-for-green-data-centers",
+      "summary": "You may never have heard of Envision, but the Chinese company is one of the world’s largest producers of wind turbines and builds a wide range of other electrotech. Its latest venture includes an off-grid industrial campus where data…",
+      "author": "Akshat Rathi, Lili Pike, Oscar Boyd and Julia Press",
+      "section": "Climate",
+      "published": "2026-12-17T06:00:33+01:00",
+      "minutes": 24
+    },
+    {
+      "title": "Jim Chalmers on Australia’s Age of Uncertainty",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-treasurer-jim-chalmers-on-2027-economy-housing-and-politics-podcast",
+      "summary": "The treasurer discusses the outlook for 2027, housing affordability and the challenges of governing in an increasingly volatile world.",
+      "author": "Bloomberg News",
+      "section": "Politics",
+      "published": "2026-12-17T02:54:42+01:00",
+      "minutes": 16
+    },
+    {
+      "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup",
+      "summary": "Apple Inc. is scaling back sales of its $3,699 Vision Pro headset less than three years after its debut, marking a retreat from a product the company once hoped would rival the iPhone in importance.",
+      "author": "Mark Gurman",
+      "section": "Technology",
+      "published": "2026-12-16T18:57:31+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "What It Takes to Mint Millionaire Entrepreneurs in America",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/how-family-wealth-background-and-early-careers-shape-america-s-entrepreneurs",
+      "summary": "Early-career exposure to key industries beats access to capital, according to a comprehensive new study.",
+      "author": "Ben Steverman, Michelle Amponsah and Jennah Haque",
+      "section": "Business",
+      "published": "2026-12-17T12:00:24+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Tata Group Needs to Move on From Patriarchs. Here’s How",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-16/tata-group-needs-to-move-on-from-patriarchs-here-s-how",
+      "summary": "The battle for control at India’s Tata Group can look like a struggle over family succession, a fight between philanthropy and profit, or even a personality clash. It’s none of those.",
+      "author": "Srinivasan Sivabalan",
+      "section": "Opinion",
+      "published": "2026-12-16T20:00:08+01:00",
+      "minutes": 6
+    }
+  ]
+}
