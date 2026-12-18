@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-18T12:31:25+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Singapore Wants Me to Have a Baby. I’m Still Doing the Math",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-child-support-package-does-the-math-add-up",
+      "summary": "The city-state is spending billions to make parenthood more affordable. For my generation, the calculation goes far beyond money.",
+      "author": "Nurin Sofia",
+      "section": "Business",
+      "published": "2026-12-18T01:00:18+01:00",
+      "minutes": 11
+    },
+    {
+      "title": "Why More US States Are Embracing ‘Tax the Rich’ Policies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/taxing-the-rich-why-more-us-states-are-targeting-wealthy-residents",
+      "summary": "In early December, New York City Mayor Zohran Mamdani proposed tax code changes that would make the combined city and state income-tax rate for the highest earners among the steepest in the nation. The push is the latest expression of a…",
+      "author": "Caitlin Reilly",
+      "section": "Politics",
+      "published": "2026-12-18T11:30:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Britain’s Tobacco Ban Will Divide Adults for Life",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/uk-tobacco-ban-britain-is-about-to-create-two-classes-of-adults",
+      "summary": "A new rule will permanently split Britons by birth year, testing the limits of government intervention and the public’s appetite for prohibition.",
+      "author": "Andrew Rummer",
+      "section": "News",
+      "published": "2026-12-18T08:00:18+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "The Future of Sports Looks a Lot Like Las Vegas",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/las-vegas-has-single-handedly-redefined-sports-fandom",
+      "summary": "No place exemplifies how gambling and spectacle have complicated sports fandom like Sin City.",
+      "author": "Ben Austen",
+      "section": "Life",
+      "published": "2026-12-18T11:15:09+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "With Howard Lutnick, the Buck Stops Elsewhere",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-17/howard-lutnick-nvidia-hearing-the-buck-stops-elsewhere",
+      "summary": "Howard Lutnick promised US senators at his confirmation hearing last year that he would be “very strong” on restricting the use of American chips in China’s artificial intelligence push. Yet as Commerce secretary, Lutnick cultivated a…",
+      "author": "Jonathan Levin",
+      "section": "Opinion",
+      "published": "2026-12-17T19:20:57+01:00",
+      "minutes": 6
+    }
+  ]
+}
