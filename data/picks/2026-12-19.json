@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T11:55:37+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+      "summary": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks.",
+      "author": "Ben Weiss",
+      "section": "Markets",
+      "published": "2026-12-18T20:00:09+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "Why the US Commerce and Treasury Secretaries Are Feuding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/lutnick-versus-bessent-why-the-commerce-and-treasury-secretaries-are-feuding",
+      "summary": "Cabinet officials usually keep their knives hidden. Not US Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent.",
+      "author": "Justin Sink",
+      "section": "Politics",
+      "published": "2026-12-18T21:34:53+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "German Makeup Firm Bets on Walmart to Crack US Beauty Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/german-makeup-firm-bets-on-walmart-to-crack-us-beauty-market",
+      "summary": "Cosnova GmbH’s bid to conquer the world’s largest beauty market rests on bright-fuchsia grocery-store shelves, sometimes barely an arm’s length wide, stocking the German company’s lip tints, glosses, and mascaras.",
+      "author": "Laura Malsch",
+      "section": "Business",
+      "published": "2026-12-19T07:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Forget Brisket. Dallas Has a New Signature Dish",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/dallas-best-restaurants-for-indian-chicken-tikka",
+      "summary": "Chicken tikka has come to define the city, as the local tech and finance scene booms.",
+      "author": "Matthew G Miller and Joe Lovinger",
+      "section": "Life",
+      "published": "2026-12-18T12:10:09+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "AI’s ‘Inevitability’ Argument Repeats Globalization’s Biggest Mistake",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/ai-s-inevitability-argument-repeats-globalization-s-biggest-mistake",
+      "summary": "In September 2005 Tony Blair addressed the Labour Party Conference with a rousing paean not to workers’ rights, the traditional fare of such a gathering, but to globalization. “I hear people say we have to stop and debate globalization,”…",
+      "author": "Adrian Wooldridge",
+      "section": "Opinion",
+      "published": "2026-12-18T14:00:09+01:00",
+      "minutes": 6
+    }
+  ]
+}
