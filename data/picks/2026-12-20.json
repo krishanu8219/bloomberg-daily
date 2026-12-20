@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-20T11:59:48+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+      "summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
+      "author": "Vince Golle and Craig Stirling",
+      "section": "Economics",
+      "published": "2026-12-19T22:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "author": "Jeran Wittenstein and Ryan Vlastelica",
+      "section": "Finance",
+      "published": "2026-12-19T15:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "author": "Davide Barbuscia and Aaron Weinman",
+      "section": "Markets",
+      "published": "2026-12-19T21:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
+      "summary": "The US and Canada are barreling toward a potential tariff escalation in January, as the White House stays largely silent on whether it will proceed with President Donald Trump’s threat to slap 50% tariffs on Canadian cars and trucks.",
+      "author": "Josh Wingrove and Brian Platt",
+      "section": "Business",
+      "published": "2026-12-19T18:00:14+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Lutnick Raised Interesting Questions About Bessent and Greer",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-19/lutnick-raised-interesting-questions-about-bessent-and-greer",
+      "summary": "US Commerce Secretary Howard Lutnick took a bipartisan beating Thursday from lawmakers demanding answers on how his department failed to keep Nvidia Corp.’s advanced artificial intelligence chips out of China’s hands.",
+      "author": "Robert Burgess",
+      "section": "Opinion",
+      "published": "2026-12-19T14:00:13+01:00",
+      "minutes": 5
+    }
+  ]
+}
