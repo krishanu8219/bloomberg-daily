@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T14:24:32+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Vast Philippine Graft Scandal May Get Overtaken by Campaign Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/a-2-billion-flood-scandal-tests-the-philippines-as-next-election-looms",
+      "summary": "With Sara Duterte ousted as VP and the 2028 election looming, the window for reforms is narrowing.",
+      "author": "Rosalind Mathieson and Andreo Calonzo",
+      "section": "Politics",
+      "published": "2026-12-21T00:00:12+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "How Trash Cans Became a Political Symbol in Paris",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/protests-in-paris-turned-public-trash-cans-into-a-political-symbol",
+      "summary": "The design of public benches, chairs and trash bins in Paris was a flashpoint even before protesters deployed the city’s urban furniture as barricades.",
+      "author": "Catherine Bennett",
+      "section": "News",
+      "published": "2026-12-21T09:01:13+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "How to Get More From Germany’s New Retirement Overhaul",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/germany-s-2027-pension-reform-how-to-maximize-your-retirement-savings",
+      "summary": "Bigger subsidies and new investment options could boost retirement savings. Here’s how to choose between them and avoid costly mistakes.",
+      "author": "Nicholas Comfort",
+      "section": "Finance",
+      "published": "2026-12-21T06:00:13+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Ukraine Steel Industry Counts Cost of Russia's Targeted Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-steel-industry-counts-cost-of-russia-s-targeted-attacks",
+      "summary": "Production is down more than 80%, the result of strikes on facilities, the blockade of Black Sea ports, and EU import restrictions.",
+      "author": "Yurii Stasiuk",
+      "section": "Business",
+      "published": "2026-12-21T06:30:12+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "How Latin America Can Turn Its State Companies Into Cash Cows",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-21/from-pemex-to-codelco-latin-america-s-state-capitalism-needs-a-new-model",
+      "summary": "A decades-old debate is resurfacing in Latin America at a tricky time: what to do with the region’s prized but often inefficient state-owned companies.",
+      "author": "Juan Pablo Spinetto",
+      "section": "Opinion",
+      "published": "2026-12-21T13:00:12+01:00",
+      "minutes": 7
+    }
+  ]
+}
