@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T13:53:42+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview",
+      "summary": "Speaking to Bloomberg TV in his first interview, Pinkesh Nahar accepted that Radiant World had fabricated emails and created multiple invoices for the same cargo but argued his company had done nothing wrong.",
+      "author": "Jack Farchy and Francine Lacqua",
+      "section": "Politics",
+      "published": "2026-12-22T07:30:23+01:00",
+      "minutes": 12
+    },
+    {
+      "title": "Two Years Into the DEI Crackdown, How Diverse Are America’s Top MBA Programs?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/minority-enrollment-falls-at-america-s-top-mba-programs-amid-dei-crackdown",
+      "summary": "Amid a retreat from diversity efforts, leading US business schools see declines in underrepresented minority enrollment.",
+      "author": "Robb Mandelbaum",
+      "section": "Business",
+      "published": "2026-12-22T06:01:36+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/idled-nomura-crypto-team-plays-padel-as-bank-puts-trades-on-hold",
+      "summary": "Employees at Nomura Holdings Inc.’s cryptocurrency unit in Dubai, faced with a near-total shutdown of trading since losses last year and an ongoing rout of digital assets, have found a way to pass the time: playing padel.",
+      "author": "Donal Griffin and Ryan Weeks",
+      "section": "Markets",
+      "published": "2026-12-21T16:14:43+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "HBO’s ‘Harry Potter’ TV Series is a High-Stakes Streaming Gamble",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble",
+      "summary": "This past July, around 6,000 people made the pilgrimage to the grounds of an old World War II aircraft factory. They weren’t coming to see any vintage Halifax heavy bombers or Mosquito fighter planes. Now the site is one of the UK’s…",
+      "author": "Hannah Miller",
+      "section": "Life",
+      "published": "2026-12-22T12:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Allianz’s Wimmer Deepens Asset Management Push as Rivals Exit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/allianz-andreas-wimmer-asset-management",
+      "summary": "At a time when many insurers are throwing in the towel on their fund units, Andreas Wimmer is taking a contrarian route.",
+      "author": "Stephan Kahl and Leonard Kehnscherper",
+      "section": "Finance",
+      "published": "2026-12-22T06:45:00+01:00",
+      "minutes": 7
+    }
+  ]
+}
