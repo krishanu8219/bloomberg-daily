@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T13:34:28+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Democrats Face Complicated Calculus on When to Enter 2028 Race",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/democrats-face-complicated-calculus-on-when-to-enter-2028-race",
+      "summary": "Andy Beshear has been hosting donors at his governor’s mansion. Pete Buttigieg announced a book tour through key primary states. And JB Pritzker and Cory Booker are among those schmoozing Democrats in early voting South Carolina.",
+      "author": "Catherine Lucey",
+      "section": "Politics",
+      "published": "2026-12-22T18:00:00+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "An Energy Battle Is Coming. Here Are 7 Ways to Tell Who’s Winning",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/permitting-reform-baaja-s-impact-on-energy-and-development-in-2027",
+      "summary": "Most of the time when Congress passes a monumental law, it’s pretty clear what it will mean for the next year: Taxes will be lower, say, or banks will be rescued, or people won’t have healthcare. Recently, however, it passed a law that…",
+      "author": "Mark Gongloff",
+      "section": "Opinion",
+      "published": "2026-12-23T11:30:32+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+      "summary": "On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the company launched its lauded M4…",
+      "author": "Bloomberg News",
+      "section": "Technology",
+      "published": "2026-12-22T23:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Ten Climate Books to Enlighten and Entertain Over the Holidays",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/ten-climate-books-to-enlighten-and-entertain-over-the-holidays",
+      "summary": "We’ve compiled a list to replenish your book shelf with informative reads well into 2027.",
+      "author": "Coco Liu",
+      "section": "Climate",
+      "published": "2026-12-23T06:01:38+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Why Are All-You-Can-Eat Buffets Thriving in the Age of GLP-1s?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/ozempic-glp-1-users-indulge-in-all-you-can-eat-buffets-for-menu-options",
+      "summary": "It turns out that unlimited prime rib, fried chicken and sushi are irresistible.",
+      "author": "Joel Hart",
+      "section": "Life",
+      "published": "2026-12-23T06:15:30+01:00",
+      "minutes": 7
+    }
+  ]
+}
