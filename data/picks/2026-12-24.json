@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-24T13:42:32+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "The More I Learn About Food, the Less I Know What to Eat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/shrimp-octopus-almond-milk-among-foods-that-make-dining-decisions-difficult",
+      "summary": "From farmed salmon to heirloom tomatoes, the choices facing conscientious diners are full of contradictions. Our appetites only complicate matters.",
+      "author": "Kate Krader",
+      "section": "Life",
+      "published": "2026-12-24T06:15:16+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Icahn Is Down $25 Billion, Deep in Debt and Spoiling for a Fight",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling",
+      "summary": "The 90-year-old corporate raider is being squeezed by creditors, but he’s pushing back.",
+      "author": "Reshmi Basu, Tom Maloney, Amanda L. Gordon and Dorothy Ma",
+      "section": "Politics",
+      "published": "2026-12-23T14:00:32+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "My 2027 Resolution Is 2,400 Years Old",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-24/lying-flat-quiet-quitting-just-went-viral-but-go-back-in-history",
+      "summary": "Slacking off is not a field of endeavor in which China and the US aspire to be No. 1. But the two biggest economies in the world, with their ambitious approaches to work and productivity, have inspired backlashes that have divided…",
+      "author": "Howard Chua-Eoan",
+      "section": "Opinion",
+      "published": "2026-12-24T08:00:17+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Squishy Toys Are the Latest Craze, Leaving Toy Giants Behind",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/squishy-toys-are-the-latest-craze-leaving-toy-giants-behind",
+      "summary": "Stress balls have gathered dust in office workers’ cubicles for years, but their more colorful cousins are flying off shelves as the latest toy craze.",
+      "author": "Ann Gehan and Dawn C. Chmielewski",
+      "section": "Business",
+      "published": "2026-12-23T14:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Hunting Tax Savings, Investors Rush to Sell Tech Stocks at a Loss Before Year-End",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/tax-loss-harvesting-how-the-tech-selloff-could-cut-your-2026-tax-bill",
+      "summary": "Investors haven’t had many opportunities to harvest tax losses in recent years.",
+      "author": "Zijia Song",
+      "section": "Finance",
+      "published": "2026-12-23T13:30:32+01:00",
+      "minutes": 6
+    }
+  ]
+}
