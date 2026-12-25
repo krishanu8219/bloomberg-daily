@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-25T13:29:22+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "The Good Climate News That Happened in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/why-2026-was-still-a-good-year-for-the-climate",
+      "summary": "Although COP talks fell apart, the world made some inroads in renewable energy and climate tech funding.",
+      "author": "Coco Liu and Olivia Rudgard",
+      "section": "Climate",
+      "published": "2026-12-25T13:00:27+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+      "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
+      "author": "Lu Wang",
+      "section": "Markets",
+      "published": "2026-12-24T19:14:50+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Ro Khanna’s Stock-Trade Defense Isn't Working",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-24/ro-khanna-s-stock-trade-defense-isn-t-working",
+      "summary": "Of the many Democrats pondering a run for president in 2028, none has been more transparent about it than California Representative Ro Khanna. The Silicon Valley progressive has already hired campaign staffers and advisers in early…",
+      "author": "Erika D. Smith",
+      "section": "Opinion",
+      "published": "2026-12-24T12:30:16+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
+      "summary": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&P 500 Index deliver its first back-to-back weekly gains since early September.",
+      "author": "Jessica Menton",
+      "section": "Technology",
+      "published": "2026-12-24T15:20:34+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Cuba’s Private Sector Fears It’s Now a Target of Trump’s Sanctions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+      "summary": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign.",
+      "author": "Jim Wyss",
+      "section": "Politics",
+      "published": "2026-12-24T12:00:00+01:00",
+      "minutes": 4
+    }
+  ]
+}
