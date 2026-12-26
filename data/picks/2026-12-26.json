@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T12:50:15+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Books We Read in 2026 to Prepare Us for Tech’s Future",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-25/the-effect-of-ai-on-jobs-tech-books-to-read-for-the-future",
+      "summary": "When we sit down to compile this annual tech reading list, in which we recommend the books that have helped frame our thinking as we head into the new year, we don’t tend to discuss a unified theme. And yet, one always seems to clearly…",
+      "author": "Dave Lee, Catherine Thorbecke and Parmy Olson",
+      "section": "Opinion",
+      "published": "2026-12-25T14:00:27+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Holiday Travel Disruptions Persist as Storms Cause Flight Delays",
+      "url": "https://www.bloomberg.com/en/news/thp/2026-12-25/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winter-s-grasp",
+      "summary": "Storms that delayed or cancelled hundreds of flights and disrupted holiday travel for thousands of Americans stretched into the long holiday weekend, ensuring that the weather on both coasts would not go quietly into the new year.",
+      "author": "THE ASSOCIATED PRESS (The Associated Press)",
+      "section": "Climate",
+      "published": "2026-12-25T16:30:39+01:00",
+      "minutes": 3
+    },
+    {
+      "title": "The Global Oil Shock That Wasn’t",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/the-global-oil-shock-that-wasn-t",
+      "summary": "When the US and Israel first attacked Iran 10 months ago, experts warned of $150 barrels of oil. Also on this episode, the future of the AI industry.",
+      "author": "Max Chafkin and Stacey Vanek Smith",
+      "section": "Politics",
+      "published": "2026-12-25T11:00:27+01:00",
+      "minutes": 3
+    },
+    {
+      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+      "summary": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+      "author": "Maddie Parker",
+      "section": "Business",
+      "published": "2026-12-26T01:01:00+01:00",
+      "minutes": 2
+    },
+    {
+      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+      "author": "Elena Mazneva",
+      "section": "Markets",
+      "published": "2026-12-26T09:46:02+01:00",
+      "minutes": 2
+    }
+  ]
+}
