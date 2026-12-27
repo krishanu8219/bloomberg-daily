@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "generated": "2026-12-27T12:57:33+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "A New Year’s Plea for Constitutional Restraint",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-26/democrats-must-respect-constitutional-norms-trump-has-flouted",
+      "summary": "Over the last two years, I have written a great deal about various ways in which President Donald Trump’s administration has flouted the rule of law. As 2026 comes to an end, I would like to say a bit about the constitutional dangers that…",
+      "author": "Stephen L. Carter",
+      "section": "Opinion",
+      "published": "2026-12-26T14:00:27+01:00",
+      "minutes": 5
+    },
+    {
+      "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
+      "summary": "The US ambassador to the United Nations described Cuba’s communist-led government as “shaky” and isolated as the US builds up military forces in the region and some Republican lawmakers warn against an attack.",
+      "author": "Joel Leon",
+      "section": "Politics",
+      "published": "2026-12-26T19:48:18+01:00",
+      "minutes": 3
+    },
+    {
+      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
+      "author": "Elena Mazneva",
+      "section": "Markets",
+      "published": "2026-12-26T14:49:43+01:00",
+      "minutes": 3
+    },
+    {
+      "title": "BOK Drops Reference to Rate Direction in Annual Statement",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+      "summary": "South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes.",
+      "author": "Soo-Hyang Choi and Whanwoong Choi",
+      "section": "Economics",
+      "published": "2026-12-27T04:00:00+01:00",
+      "minutes": 3
+    },
+    {
+      "title": "Houlihan Terminates Head of Special Situations in Middle East",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/houlihan-terminates-head-of-special-situations-in-middle-east",
+      "summary": "Investment bank Houlihan Lokey Inc. has terminated Arun Reddy, a managing director based in Dubai, following an internal investigation on a potential breach of the firm’s compliance policy, according to people familiar with the matter who…",
+      "author": "Irene García Pérez and Laura Gardner Cuesta",
+      "section": "Finance",
+      "published": "2026-12-26T20:22:17+01:00",
+      "minutes": 2
+    }
+  ]
+}
