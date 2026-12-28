@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T15:42:07+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Goldman CEO Told PE to Stop Blaming the Market and Sell Already",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/goldman-sachs-ceo-david-solomon-urges-private-equity-firms-to-sell-assets",
+      "summary": "David Solomon advised buyout managers to make their peace with the current conditions so they can return investors’ cash",
+      "author": "Layan Odeh and Preeti Singh",
+      "section": "Finance",
+      "published": "2026-12-27T23:00:29+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Malaysia’s Anwar Faces a Shorter Runway to Win Back Voters as Coalition Rift Deepens",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+      "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national…",
+      "author": "Ram Anand",
+      "section": "Markets",
+      "published": "2026-12-28T00:00:00+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Great Whiskey Hasn’t Been This Affordable in Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/whiskey-prices-are-falling-11-of-the-best-bottles-to-buy-now",
+      "summary": "Slowing demand and swelling inventories are bringing down the price of everything from Kentucky bourbon to rare Japanese whisky",
+      "author": "Brad Japhe",
+      "section": "Life",
+      "published": "2026-12-28T11:15:18+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff",
+      "summary": "Personal AI agents promise to save consumers time and money. For the people on the other side of those interactions? Not so much.",
+      "author": "Issie Lapowsky",
+      "section": "Technology",
+      "published": "2026-12-28T13:00:19+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "Texas’ First Democratic Attorney General in Decades Puts End to Conservative Era",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/texas-new-democrat-attorney-general-has-to-contend-with-conservative-courts",
+      "summary": "Texas is poised to get its first Democratic attorney general in more than three decades when Nathan Johnson is sworn into office, ending an era in which the state functioned as the national engine for the conservative Republican legal…",
+      "author": "Madlin Mekelburg",
+      "section": "Politics",
+      "published": "2026-12-28T12:00:00+01:00",
+      "minutes": 6
+    }
+  ]
+}
