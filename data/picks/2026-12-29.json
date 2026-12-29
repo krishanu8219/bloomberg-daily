@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T14:49:54+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+      "summary": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
+      "author": "Josh Sisco, Leah Nylen, Crystal Tse and Yiqin Shen",
+      "section": "Markets",
+      "published": "2026-12-28T18:10:19+01:00",
+      "minutes": 10
+    },
+    {
+      "title": "Trump’s Cuba Strikes Test US Primacy and Split the Hemisphere",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere",
+      "summary": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program…",
+      "author": "Eric Martin, Stephen Wicary and Gonzalo Soto",
+      "section": "Politics",
+      "published": "2026-12-28T22:29:16+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Google’s Labs Group is ‘Chasing the Future’ to Find Its Next Big AI Hit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+      "summary": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+      "author": "Davey Alba and Julia Love",
+      "section": "Technology",
+      "published": "2026-12-29T13:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Britain’s Soft Power Rests on Feline Shoulders",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/larry-the-cat-uk-soft-power-rests-on-feline-shoulders",
+      "summary": "When Andy Burnham traveled to Brussels last month to sign a landmark deal bringing the UK and European Union closer post-Brexit, he was given a special gift to mark the occasion. Handed over with great fanfare by European Parliament…",
+      "author": "Rosa Prince",
+      "section": "Opinion",
+      "published": "2026-12-29T06:00:03+01:00",
+      "minutes": 6
+    },
+    {
+      "title": "El Niño Is Changing How Fish Taste as Anchovies Become Scarcer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/el-nino-is-changing-the-taste-of-fish-with-anchovies-becoming-harder-to-catch",
+      "summary": "A powerful El Niño is driving anchovies into deeper waters off South America, depleting catches and forcing a rethink of what the world’s farmed fish eat.",
+      "author": "James Attwood, Carla Samon Ros, Hallie Gu and Yusuke Maekawa",
+      "section": "Climate",
+      "published": "2026-12-28T23:01:45+01:00",
+      "minutes": 6
+    }
+  ]
+}
