@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T14:21:19+01:00",
+  "source": [
+    "https://feed.quanwenrss.com/feed/bloomberg-latest.xml",
+    "https://feed.quanwenrss.com/feed/bloomberg-technology-ai.xml"
+  ],
+  "articles": [
+    {
+      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/world-s-richest-people-added-617-billion-to-their-collective-wealth-in-2026",
+      "summary": "This year saw the creation of the world’s first trillionaire, a defeated billionaire tax and a wildly volatile AI boom.",
+      "author": "Sophie Alexander, Brunella Tipismana Urbano and Jack Witzig",
+      "section": "Finance",
+      "published": "2026-12-31T13:00:24+01:00",
+      "minutes": 9
+    },
+    {
+      "title": "Should You Trust AI With the Wine List?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/can-ai-pick-good-wines-an-expert-critic-tests-the-limits",
+      "summary": "Chatbots are fluent in grapes, regions and markups. A veteran wine critic finds they still miss what makes a bottle right for the moment.",
+      "author": "Elin McCoy",
+      "section": "Life",
+      "published": "2026-12-31T10:00:23+01:00",
+      "minutes": 8
+    },
+    {
+      "title": "Get Ready for Another Convulsive Year in Latin America",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-31/from-cuba-to-argentina-get-ready-for-another-convulsive-year-in-latin-america",
+      "summary": "Regular watchers of Latin America and the Caribbean know to expect the unexpected, and 2027 won’t be any different.",
+      "author": "Juan Pablo Spinetto",
+      "section": "Opinion",
+      "published": "2026-12-31T12:00:22+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+      "summary": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026.",
+      "author": "Kwaku Gyasi",
+      "section": "Markets",
+      "published": "2026-12-31T07:00:00+01:00",
+      "minutes": 7
+    },
+    {
+      "title": "The US Economy Enters 2027 on Solid Footing But With New Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
+      "summary": "The US economy appears to be heading into 2027 on solid footing, though volatility in financial markets has underscored the risks it faces in the new year.",
+      "author": "Aidan Williams",
+      "section": "Economics",
+      "published": "2026-12-31T12:00:00+01:00",
+      "minutes": 5
+    }
+  ]
+}
